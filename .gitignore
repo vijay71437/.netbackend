@@ -1,0 +1,27 @@
+# .NET build and IDE output
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+coverage*/
+*.nupkg
+# Java
+*.class
+.gradle/
+build/
+target/
+# Local secrets and overrides
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+*.pfx
+*.key
+*.pem
+# OS files
+.DS_Store

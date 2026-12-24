@@ -1,10 +1,10 @@
 # Learning Progress
 
-All modules are pending until completed and reviewed.
+Modules are marked complete only after their lessons and assessments are reviewed.
 
 | Module | Status | Evidence / link | Weak areas |
 |---|---|---|---|
-| [C# Fundamentals](01-CSharp-Fundamentals/) | Pending | — | — |
+| [C# Fundamentals](01-CSharp-Fundamentals/) | In progress | [Lesson 01 practice](01-CSharp-Fundamentals/practice/01-ValueAndReferenceTypes/) | Reference reassignment, object parameters, struct reference fields |
 | [Advanced C#](02-Advanced-CSharp/) | Pending | — | — |
 | [ASP.NET Core Web API](03-ASPNET-Core-WebAPI/) | Pending | — | — |
 | [SQL Server and PostgreSQL](04-Databases/) | Pending | — | — |
@@ -28,6 +28,7 @@ All modules are pending until completed and reviewed.
 
 | Date | Concept | Exercise | Review notes | Next step |
 |---|---|---|---|---|
+| 2026-12-24 | Value/reference types | Submitted; partially complete | Integer copy, shared object mutation and value parameter are correct by inspection. Reassignment, object parameter and struct-copy exercises not demonstrated. | Stack, heap and memory management; revisit remaining Lesson 01 exercises. |
 
 ## Phase assessment
 

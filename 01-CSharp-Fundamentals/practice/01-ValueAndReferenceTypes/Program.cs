@@ -28,7 +28,17 @@ static void Modify(int number)
 
 int value = 50;
 Modify(value);
-Console.WriteLine($"Value after method call: {value}"); // Value after method call:
+Console.WriteLine($"Value after method call: {value}"); // Value after method call: 50
+
+static void Modify1(Employee employee)
+{
+    employee.Name = "rahul";
+}
+
+Employee employee = new Employee();
+employee.Name = "John Doe";
+Modify1(employee);
+Console.WriteLine($"Employee name after method call: {employee.Name}"); // Employee name after
 
 // TODO: Exercise 1 - Copy a value type and change the copy.
 // TODO: Exercise 2 - Share a reference, then reassign it.

@@ -4,7 +4,7 @@ Modules are marked complete only after their lessons and assessments are reviewe
 
 | Module | Status | Evidence / link | Weak areas |
 |---|---|---|---|
-| [C# Fundamentals](01-CSharp-Fundamentals/) | In progress | [Lesson 01 practice](01-CSharp-Fundamentals/practice/01-ValueAndReferenceTypes/) | Reference reassignment, object parameters, struct reference fields |
+| [C# Fundamentals](01-CSharp-Fundamentals/) | In progress | [Lesson 01](01-CSharp-Fundamentals/practice/01-ValueAndReferenceTypes/), [Lesson 02](01-CSharp-Fundamentals/practice/02-StackHeapAndMemoryManagement/) | Lesson 01 remaining cases; allocation-measurement warm-up |
 | [Advanced C#](02-Advanced-CSharp/) | Pending | — | — |
 | [ASP.NET Core Web API](03-ASPNET-Core-WebAPI/) | Pending | — | — |
 | [SQL Server and PostgreSQL](04-Databases/) | Pending | — | — |
@@ -29,6 +29,7 @@ Modules are marked complete only after their lessons and assessments are reviewe
 | Date | Concept | Exercise | Review notes | Next step |
 |---|---|---|---|---|
 | 2026-12-24 | Value/reference types | Submitted; partially complete | Integer copy, shared object mutation and value parameter are correct by inspection. Reassignment, object parameter and struct-copy exercises not demonstrated. | Stack, heap and memory management; revisit remaining Lesson 01 exercises. |
+| 2026-12-24 | Stack, heap and GC | Submitted; four exercises demonstrated | Nested method tracing, returned object mutation, allocation delta and retained collection references are correct by inspection. Measurement excludes array creation and includes employee objects and interpolated names; add warm-up and repeat for comparison. Debugger observation not verified. | Boxing and unboxing |
 
 ## Phase assessment
 
